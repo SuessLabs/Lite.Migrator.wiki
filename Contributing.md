@@ -1,4 +1,4 @@
-## Contributing
+## How to Contribute
 1. Fork on GitHub
 2. Create a branch
 3. Code (_and add tests)
@@ -8,17 +8,17 @@
 5. Get the PR merged
 6. Welcome to our contributors' list!
 
-### How To Build
+## How To Build
 ```
 dotnet build source\SqlMigrator.sln
 ```
 
-### How to Test
+## How to Test
 ```
 dotnet test source\SqlMigrator.Tests\SqlMigrator.SystemTests.csproj
 ```
 
-### Coding Style
+## Coding Style
 This project uses [EditorConfig](https://raw.githubusercontent.com/fluentmigrator/fluentmigrator/master/.editorconfig) to keep the coding style common. If your IDE doesn't support ``.editorconfig`` files then please tidy up before contributing.
 
 * Indent type: ``spaces``
