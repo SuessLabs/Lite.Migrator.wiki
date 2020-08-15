@@ -5,26 +5,8 @@ No system is perfect. This framework only gets better when contributors like you
 ### SQLite Triggers.
 Because we parse on the semicolon, having another semicolon inside a statement currently is not supported.
 
-As an example, notice the ``update`` statement inside of the ``create trigger``:
+As an example, notice the ``UPDATE`` statement inside of our, ``CREATE TRIGGER``:
 ```sql
-CREATE TABLE SalesOrder (
-  [Id] VARCHAR(36) PRIMARY KEY NOT NULL,
-  [OrderGuid] VARCHAR(36) NOT NULL,
-  [CreatedByUserId] VARCHAR(36) NOT NULL,
-  [CreatedDttm] DATETIME NOT NULL,
-  [RegisterId] VARCHAR(36) NOT NULL,
-  [OrderStatusId] INT NOT NULL,
-  [CustomerId] VARCHAR(36) NULL,
-  [ModifiedDttm] DATETIME NULL,
-  [ModifiedSalesPrice] FLOAT NULL,
-  [ModifiedByUserId] VARCHAR(36) NULL,
-  [SyncGuid] VARCHAR(36) NULL,
-  [SyncUpdatedDttm] DATETIME NULL,
-  [SyncIsDeleted] BIT NULL DEFAULT(0),
-  CONSTRAINT FK_SalesOrder_OrderStatusType_OrderStatusId FOREIGN KEY (OrderStatusId) REFERENCES OrderStatusType(Id),
-  CONSTRAINT FK_SalesOrder_User_ModifiedByUserId FOREIGN KEY (ModifiedByUserId) REFERENCES UserInfo(Id)
-);
-
 DROP TRIGGER IF EXISTS TRG_UserInfo_Id_AutoGenerateGuid;
 
 CREATE TRIGGER TRG_UserInfo_Id_AutoGenerateGuid
