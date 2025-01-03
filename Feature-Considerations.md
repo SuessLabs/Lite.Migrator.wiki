@@ -25,7 +25,7 @@ Template:
 * Enditity model validator between classes and database. [*](https://github.com/reckface/EntityFramework.Verify)
 * Pre and Post processors - Events that kick off before and after performing migrations.
 
-### Reorder the Constructors
+## Reorder the Constructors
 
 | Detail  | Description |
 |-|-|
@@ -58,7 +58,7 @@ public LiteMigration(string dbPath, string baseNamespace)
 public LiteMigration(string dbPath, string baseNamespace, Assembly? scriptAssembly)
 ```
 
-### Migration Naming Schemas
+## Migration Naming Schemas
 
 | Detail  | Description |
 |-|-|
@@ -73,7 +73,7 @@ Sample of different naming conventions styles:
 * `YYYYMMDD-hhmmss_Title-of-Migration.sql` - Separate on underscore; auto remove hyphens.
 * `YYYY_MM_DD_hhmmss_Title_of_Migration.sql` - Laravel naming convention.
 
-### Connect after Constructing
+## Connect after Constructing
 
 | Detail  | Description |
 |-|-|
@@ -99,7 +99,7 @@ using (var migrator = new Migrator(...))
 }
 ```
 
-### Class Name Change
+## Class Name Change
 
 | Detail  | Description |
 |-|-|
@@ -115,7 +115,7 @@ New name proposals instead of `LiteMigration`
 * `Migrater`
 * `Migration` - No
 
-### Transactions
+## Transactions
 
 | Detail  | Description |
 |-|-|
