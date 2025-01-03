@@ -7,7 +7,7 @@ Template:
 ```
 | Detail  | Description |
 |-|-|
-| Status  | |
+| Status  | TBD |
 | Date    | yyyy-mm-dd |
 | Details | |
 | Proposed for | |
@@ -57,6 +57,21 @@ public LiteMigration(string dbPath)
 public LiteMigration(string dbPath, string baseNamespace)
 public LiteMigration(string dbPath, string baseNamespace, Assembly? scriptAssembly)
 ```
+
+### Migration Naming Schemas
+
+| Detail  | Description |
+|-|-|
+| Status  | TBD |
+| Date    | 2025-01-01 |
+| Details | Allow for different migration naming schemas. Currently, it is a solid definition of `YYYYMMDDhhmm-TitleOfMigration.sql` |
+| Proposed for | |
+
+Sample of different naming conventions styles:
+
+* `YYYYMMDDhhmmss-Title-Of-Migration.sql` - Separate the first hyphen, and ignore the rest.
+* `YYYYMMDD-hhmmss_Title-of-Migration.sql` - Separate on underscore; auto remove hyphens.
+* `YYYY_MM_DD_hhmmss_Title_of_Migration.sql` - Laravel naming convention.
 
 ### Connect after Constructing
 
