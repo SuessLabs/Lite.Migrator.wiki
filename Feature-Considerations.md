@@ -29,10 +29,11 @@ Template:
 
 | Detail  | Description |
 |-|-|
-| Status  | Testing |
+| Status  | Done |
 | Date    | 2024-12-31 |
 | Details | Constructing an object should be linear and not scattered when adding an argument. |
-| Proposed for | v0.8
+| Proposed for | v0.9 |
+| Closing Notes | Accepted proposal'_Model B_' and has been merged into develop branch for v0.9. |
 
 ```cs
 // Before (v0.6)
@@ -43,14 +44,14 @@ public LiteMigration(DatabaseType databaseType)
 public LiteMigration(string databasePath, Assembly assm, string baseNamespace)
 public LiteMigration(string databasePath, string baseNamespace, DatabaseType databaseType, string baseAssembly = "")
 
-// Model A
+// Model A - Always provide migration path in BaseNamespace and Assembly where to find them
 public LiteMigration()
 public LiteMigration(string baseNamespace)
 public LiteMigration(string baseNamespace, Assembly assm)
 public LiteMigration(string baseNamespace, Assembly assm, string databasePath)
 public LiteMigration(string baseNamespace, Assembly? baseAssembly = null, string databasePath)
 
-// Model B - Assume current assembly
+// Model B - Database path first. When Assembly not provided, assumes 'CallingAssembly'
 public LiteMigration()  // Default, in-memory db
 public LiteMigration(string dbPath)
 public LiteMigration(string dbPath, string baseNamespace)
