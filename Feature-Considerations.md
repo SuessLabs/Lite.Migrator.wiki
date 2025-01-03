@@ -1,5 +1,3 @@
-# LiteMigrator - Feature Considerations
-
 Below is a list of features under consideration. Some are nice to haves, others may need some more thought. Overall, things must have a "need" before it is adopted.
 
 Template:
